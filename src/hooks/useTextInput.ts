@@ -22,6 +22,7 @@ import { env } from '../utils/env.js'
 import { isFullscreenEnvEnabled } from '../utils/fullscreen.js'
 import type { ImageDimensions } from '../utils/imageResizer.js'
 import { isModifierPressed, prewarmModifiers } from '../utils/modifiers.js'
+import { appendFileSync } from 'fs'
 import { useDoublePress } from './useDoublePress.js'
 
 type MaybeCursor = void | Cursor
@@ -245,6 +246,7 @@ export function useTextInput({
   ])
 
   function handleEnter(key: Key) {
+    appendFileSync('/tmp/claude-enter-debug.log', `${new Date().toISOString()} - handleEnter called with key: ${JSON.stringify(key)}\n`)
     if (
       multiline &&
       cursor.offset > 0 &&

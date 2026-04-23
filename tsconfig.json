@@ -11,7 +11,7 @@
         "./stubs/ant-claude-for-chrome-mcp.ts"
       ],
       "color-diff-napi": [
-        "./stubs/color-diff-napi.ts"
+        "./src/native-ts/color-diff/index.ts"
       ],
       "src/*": [
         "./src/*"

@@ -7,8 +7,8 @@
     "claude-haha": "./bin/claude-haha"
   },
   "scripts": {
-    "claude-haha": "bun run ./bin/claude-haha",
-    "start": "bun run ./bin/claude-haha"
+    "claude-haha": "bash ./bin/claude-haha",
+    "start": "bash ./bin/claude-haha"
   },
   "dependencies": {
     "@anthropic-ai/sandbox-runtime": "^0.0.44",
@@ -73,5 +73,8 @@
     "xss": "^1.0.15",
     "yaml": "^2.8.3",
     "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0"
   }
 }

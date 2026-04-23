@@ -1,1 +1,4 @@
 preload = ["./preload.ts"]
+
+[alias]
+"color-diff-napi" = "./src/native-ts/color-diff/index.ts"
