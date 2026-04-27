@@ -776,13 +776,13 @@ export async function runHeadless(
     (Boolean(validateUuid(options.resume)) || options.resume.endsWith('.jsonl'))
   const isUsingSdkUrl = Boolean(options.sdkUrl)
 
-  if (!inputPrompt && !hasValidResumeSessionId && !isUsingSdkUrl) {
-    process.stderr.write(
-      `Error: Input must be provided either through stdin or as a prompt argument when using --print\n`,
-    )
-    gracefulShutdownSync(1)
-    return
-  }
+  // if (!inputPrompt && !hasValidResumeSessionId && !isUsingSdkUrl) {
+  //   process.stderr.write(
+  //     `Error: Input must be provided either through stdin or as a prompt argument when using --print\n`,
+  //   )
+  //   gracefulShutdownSync(1)
+  //   return
+  // }
 
   if (options.outputFormat === 'stream-json' && !options.verbose) {
     process.stderr.write(

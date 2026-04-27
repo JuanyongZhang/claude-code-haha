@@ -5,8 +5,9 @@
     "moduleResolution": "bundler",
     "allowJs": true,
     "jsx": "react-jsx",
-    "baseUrl": ".",
+    // 1. Remove "baseUrl": "."
     "paths": {
+      // 2. Ensure all paths start with "./"
       "@ant/claude-for-chrome-mcp": [
         "./stubs/ant-claude-for-chrome-mcp.ts"
       ],
@@ -18,7 +19,7 @@
       ]
     },
     "types": [
-      "bun-types"
+      "bun" // Note: "bun" and "bun-types" are usually redundant; "bun" is preferred.
     ]
   }
 }
